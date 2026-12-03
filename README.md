@@ -21,6 +21,8 @@ output.wav = 輸出wav檔案的路徑
 
 他會對同一個資料夾中 名字是"input.wav" 的檔案做up-downscale
 
+f_sample = 8KHZ 
+
 輸出到同個資料夾中 名字是"output.wav"
 
 //-------------------------------
