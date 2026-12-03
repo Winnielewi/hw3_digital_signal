@@ -6,11 +6,8 @@ EXE的內容是 使用多相採樣去達成的 up downscale
 指令 xxx.exe input.wav target_fs output.wav 
 
 xxx.exe = 該exe檔案的路徑
-
 input.wav = wav檔案的路徑
-
 target_fs = 想要達成的fs 
-
 output.wav = 輸出wav檔案的路徑
 
 
