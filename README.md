@@ -43,6 +43,6 @@ Chatgpt 有證明給我看了 但是似懂非懂
 
 somehow it works :D
 
-Python部分之後補上
+
 
 
